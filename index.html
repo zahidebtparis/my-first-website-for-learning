@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aise Voyage | Agence de voyages</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Top Contact Bar -->
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <div class="topbar__left">
+          <a href="#contact">Facebook: Aise Voyage</a>
+          <a href="tel:+33763540344">+33 7 63 54 03 44</a>
+          <a href="tel:+33758366860">+33 7 58 36 68 60</a>
+        </div>
+        <a href="mailto:reservation@aisevoyage.com"
+          >reservation@aisevoyage.com</a
+        >
+      </div>
+    </div>
+
+    <!-- Sticky Navigation Header -->
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a href="#accueil" class="brand">Aise Voyage</a>
+
+        <nav class="nav" id="navMenu" aria-label="Navigation principale">
+          <a href="#accueil">Accueil</a>
+          <a href="#services">Services</a>
+          <a href="#destinations">Destinations</a>
+          <a href="#visa">Visa &amp; formalités</a>
+          <a href="#offres">Offres</a>
+          <a href="#contact" class="nav__cta">Contact</a>
+        </nav>
+
+        <button
+          class="burger"
+          id="burgerBtn"
+          type="button"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="accueil">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero__inner">
+          <p class="eyebrow">Agence de voyages en France</p>
+          <h1>Voyagez plus loin, avec plus de confiance.</h1>
+          <p class="hero__text">
+            Billets d'avion, séjours, visa, assurance et accompagnement
+            personnalisé pour vos voyages.
+          </p>
+          <div class="hero__actions">
+            <a href="#devis" class="btn btn--primary">Demander un devis</a>
+            <a href="#offres" class="btn btn--outline">Voir les offres</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Quote Bar -->
+      <section class="quote-section" id="devis">
+        <div class="container">
+          <form class="quote-bar" id="quoteForm">
+            <label class="field">
+              <span>Destination</span>
+              <input
+                type="text"
+                id="destinationInput"
+                name="destination"
+                placeholder="Ex. Dubaï, Istanbul, Dakar"
+                required
+              />
+            </label>
+            <label class="field">
+              <span>Service</span>
+              <select id="serviceSelect" name="service">
+                <option value="Billet d'avion">Billet d'avion</option>
+                <option value="Séjour">Séjour</option>
+                <option value="Visa">Visa</option>
+                <option value="Assurance">Assurance</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Contact</span>
+              <input
+                type="text"
+                id="contactInput"
+                name="contact"
+                placeholder="Téléphone ou email"
+                required
+              />
+            </label>
+            <button type="submit" class="btn btn--primary quote-bar__btn">
+              Envoyer
+            </button>
+          </form>
+
+          <div class="quote-result" id="quoteResult" hidden>
+            <span id="quoteResultText"></span>
+            <a
+              id="quoteWhatsAppLink"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--whatsapp"
+            >
+              Ouvrir WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature Block 1 -->
+      <section class="section reveal" id="destinations">
+        <div class="container split">
+          <div class="split__box split__box--blue">
+            <span>Vols internationaux</span>
+          </div>
+          <div class="split__content">
+            <p class="eyebrow eyebrow--dark">Destinations</p>
+            <h2>Vols internationaux</h2>
+            <p>
+              Europe, Asie, Afrique et Moyen-Orient. Nous vous aidons à choisir
+              le bon itinéraire selon votre budget et votre destination.
+            </p>
+            <a
+              href="#devis"
+              class="link-arrow"
+              data-prefill-service="Billet d'avion"
+              >Explorer →</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Feature Block 2 -->
+      <section class="section section--alt reveal" id="visa">
+        <div class="container split split--reverse">
+          <div class="split__box split__box--teal">
+            <span>Visa &amp; formalités</span>
+          </div>
+          <div class="split__content">
+            <p class="eyebrow eyebrow--dark">Accompagnement</p>
+            <h2>Formalités voyage</h2>
+            <p>
+              Préparez vos documents sans stress. Visa, assurance, réservation
+              et conseils avant le départ.
+            </p>
+            <a href="#devis" class="link-arrow" data-prefill-service="Visa"
+              >Voir les formalités →</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Offers Grid -->
+      <section class="section reveal" id="offres">
+        <div class="container">
+          <div class="section__head">
+            <div>
+              <p class="eyebrow eyebrow--dark">Promotions</p>
+              <h2>Nos offres du moment</h2>
+            </div>
+            <a href="#devis" class="link-arrow">Demander une offre →</a>
+          </div>
+
+          <div class="offers-grid">
+            <article class="offer-card">
+              <div class="offer-card__media">
+                <img
+                  src="assets/offers/offer1.jpg"
+                  alt="Offre 1"
+                  class="offer-img"
+                  data-label="Offre 1"
+                />
+              </div>
+              <div class="offer-card__body">
+                <h3>Offre 1</h3>
+                <p>Billet aller-retour &amp; assistance</p>
+                <button
+                  type="button"
+                  class="link-btn"
+                  data-select-offer="Offre 1"
+                >
+                  Choisir →
+                </button>
+              </div>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-card__media">
+                <img
+                  src="assets/offers/offer2.jpg"
+                  alt="Offre 2"
+                  class="offer-img"
+                  data-label="Offre 2"
+                />
+              </div>
+              <div class="offer-card__body">
+                <h3>Offre 2</h3>
+                <p>Hôtel &amp; séjour organisé</p>
+                <button
+                  type="button"
+                  class="link-btn"
+                  data-select-offer="Offre 2"
+                >
+                  Choisir →
+                </button>
+              </div>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-card__media">
+                <img
+                  src="assets/offers/offer3.jpg"
+                  alt="Offre 3"
+                  class="offer-img"
+                  data-label="Offre 3"
+                />
+              </div>
+              <div class="offer-card__body">
+                <h3>Offre 3</h3>
+                <p>Pack famille sur mesure</p>
+                <button
+                  type="button"
+                  class="link-btn"
+                  data-select-offer="Offre 3"
+                >
+                  Choisir →
+                </button>
+              </div>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-card__media">
+                <img
+                  src="assets/offers/offer4.jpg"
+                  alt="Offre 4"
+                  class="offer-img"
+                  data-label="Offre 4"
+                />
+              </div>
+              <div class="offer-card__body">
+                <h3>Offre 4</h3>
+                <p>Départ rapide &amp; visa</p>
+                <button
+                  type="button"
+                  class="link-btn"
+                  data-select-offer="Offre 4"
+                >
+                  Choisir →
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pillars -->
+      <section class="section section--alt reveal">
+        <div class="container">
+          <div class="pillars">
+            <div class="pillar">
+              <strong>Vols</strong><span>Billetterie aérienne</span>
+            </div>
+            <div class="pillar">
+              <strong>Séjours</strong><span>Hôtels et packages</span>
+            </div>
+            <div class="pillar">
+              <strong>Visa</strong><span>Aide formalités</span>
+            </div>
+            <div class="pillar">
+              <strong>Support</strong><span>WhatsApp et email</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="section reveal" id="services">
+        <div class="container">
+          <p class="eyebrow eyebrow--dark">Services</p>
+          <h2>Préparez votre voyage en quelques étapes</h2>
+          <div class="cards-3">
+            <div class="card">
+              <h3>Billets d'avion</h3>
+              <p>Recherche de vols, itinéraires, bagages et conditions.</p>
+            </div>
+            <div class="card">
+              <h3>Hôtels &amp; séjours</h3>
+              <p>Réservation d'hôtels et préparation de vacances.</p>
+            </div>
+            <div class="card">
+              <h3>Visa &amp; assurance</h3>
+              <p>Conseil pour les documents et protections de voyage.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Floating WhatsApp Button -->
+    <a
+      href="https://wa.me/33763540344?text=Bonjour%20Aise%20Voyage%2C%20je%20souhaite%20un%20devis."
+      class="wa-fab"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="WhatsApp"
+    >
+      WhatsApp
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+      <div class="container footer__grid">
+        <div>
+          <h3>Aise Voyage</h3>
+          <p>Au-delà des distances</p>
+          <p>
+            +33 7 63 54 03 44<br />
+            +33 7 58 36 68 60<br />
+            reservation@aisevoyage.com<br />
+            support@aisevoyage.com
+          </p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#visa">Visa &amp; formalités</a></li>
+            <li><a href="#offres">Offres</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Informations légales</h4>
+          <p class="footer__legal">
+            AISE VOYAGE — SARL<br />
+            Capital social : 50 000,00 €<br />
+            SIREN : 106 919 178<br />
+            SIRET : 106 919 178 00010<br />
+            RCS Paris
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
